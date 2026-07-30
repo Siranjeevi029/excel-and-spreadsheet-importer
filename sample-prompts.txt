@@ -1,0 +1,3 @@
+python -m agent "Create a sample employee CSV and import it into Excel and Google Sheets"
+python -m agent "Generate 40 employees and save them as an XLSX file only, skip Google Sheets"
+python -m agent "Redo the last run but with 15 rows"

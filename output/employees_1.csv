@@ -1,0 +1,26 @@
+Employee ID,Name,Department,Email,Salary,Job Title,Hire Date,Location
+EMP001,Stephanie Ross,Finance,stephanie.ross@example.com,128043,Barrister's clerk,2023-04-28,Kellyburgh
+EMP002,Michael Rivera,Finance,michael.rivera@example.com,90929,Insurance broker,2025-06-04,Bobbyhaven
+EMP003,Alexa Nunez,Marketing,alexa.nunez@example.com,131236,Legal executive,2021-12-27,North Sally
+EMP004,Philip Taylor MD,Engineering,philip.taylor.md@example.com,135739,Landscape architect,2025-06-02,Lake Deborahfort
+EMP005,Christine Joseph,Sales,christine.joseph@example.com,50068,"Development worker, community",2023-06-14,New David
+EMP006,Michael Harvey,Finance,michael.harvey@example.com,139462,"Conservator, furniture",2019-05-03,North Gwendolynburgh
+EMP007,Joseph Martin,HR,joseph.martin@example.com,123872,"Programmer, applications",2023-02-11,Port Brittany
+EMP008,Nicholas Cruz,Marketing,nicholas.cruz@example.com,72388,Lexicographer,2021-12-07,New Stephanieville
+EMP009,Megan Haynes,Sales,megan.haynes@example.com,60362,Chemical engineer,2019-05-26,Abigailborough
+EMP010,Zachary Parks,HR,zachary.parks@example.com,128595,Textile designer,2020-08-15,West Nicholasshire
+EMP011,Michael Stevens,Marketing,michael.stevens@example.com,128068,Call centre manager,2022-11-04,Port David
+EMP012,Sarah Brooks,Support,sarah.brooks@example.com,148240,"Psychologist, counselling",2018-09-07,Lake Jessica
+EMP013,Andrea Jackson,Marketing,andrea.jackson@example.com,137911,Physiotherapist,2021-07-13,New Abigail
+EMP014,Heidi Jones,HR,heidi.jones@example.com,79610,"Designer, industrial/product",2023-03-14,Orozcoland
+EMP015,Richard Erickson,Operations,richard.erickson@example.com,100441,Corporate treasurer,2021-05-05,Alexaland
+EMP016,Jonathan Glass,Support,jonathan.glass@example.com,74748,"Designer, fashion/clothing",2022-10-21,Rodriguezbury
+EMP017,Nicole Moss,Marketing,nicole.moss@example.com,67687,Print production planner,2024-12-29,Jessicaton
+EMP018,Victoria James,Sales,victoria.james@example.com,117702,TEFL teacher,2019-05-10,Lake Kristimouth
+EMP019,Anna Holmes,HR,anna.holmes@example.com,97689,"Engineer, technical sales",2021-11-30,Morenomouth
+EMP020,Rebecca Montgomery,Finance,rebecca.montgomery@example.com,104026,Ambulance person,2019-06-06,Elizabethmouth
+EMP021,Michael Barnes,Marketing,michael.barnes@example.com,121628,Recruitment consultant,2025-03-19,Danielchester
+EMP022,Jeffrey Roberts,Finance,jeffrey.roberts@example.com,96787,Probation officer,2022-10-29,West Adam
+EMP023,Samantha Johnson,Engineering,samantha.johnson@example.com,99733,Materials engineer,2020-06-12,Mariafurt
+EMP024,Patricia Williams,HR,patricia.williams@example.com,130812,Contracting civil engineer,2020-07-06,Brendaborough
+EMP025,Eric Moore,HR,eric.moore@example.com,129301,"Psychotherapist, dance movement",2018-11-10,East Patricia

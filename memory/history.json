@@ -1,0 +1,56 @@
+[
+  {
+    "run_id": "run_0001",
+    "timestamp": "2026-07-30T19:53:24.311339+00:00",
+    "user_request": "Create a sample employee CSV and import it into Excel and Google Sheets",
+    "artifacts": {
+      "csv_path": "output\\employees_1.csv",
+      "xlsx_path": "output\\employees_1.xlsx",
+      "excel_backend": "com",
+      "spreadsheet_id": "1CCY9SXtlEzxD0S4shAaY9Pja_5jBDGV7KXuTqQUZR8A",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1CCY9SXtlEzxD0S4shAaY9Pja_5jBDGV7KXuTqQUZR8A/edit",
+      "verification": {
+        "excel": {
+          "success": true,
+          "path": "output\\employees_1.xlsx",
+          "rows": 26,
+          "columns": 8,
+          "header": [
+            "Employee ID",
+            "Name",
+            "Department",
+            "Email",
+            "Salary",
+            "Job Title",
+            "Hire Date",
+            "Location"
+          ],
+          "matches_source": true,
+          "expected_rows": 26,
+          "expected_columns": 8
+        },
+        "sheets": {
+          "success": true,
+          "spreadsheet_id": "1CCY9SXtlEzxD0S4shAaY9Pja_5jBDGV7KXuTqQUZR8A",
+          "url": "https://docs.google.com/spreadsheets/d/1CCY9SXtlEzxD0S4shAaY9Pja_5jBDGV7KXuTqQUZR8A/edit",
+          "rows": 26,
+          "columns": 8,
+          "header": [
+            "Employee ID",
+            "Name",
+            "Department",
+            "Email",
+            "Salary",
+            "Job Title",
+            "Hire Date",
+            "Location"
+          ],
+          "matches_source": true,
+          "expected_rows": 26,
+          "expected_columns": 8
+        }
+      }
+    },
+    "status": "ok"
+  }
+]
