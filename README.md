@@ -15,6 +15,10 @@ Every LLM call (including its reasoning/chain-of-thought), every tool call, ever
 and every node transition is written to a per-run trace file so the whole execution is
 auditable after the fact.
 
+## Demo video
+
+[Watch the demo](https://drive.google.com/file/d/1PCAP4-4KFzsQfwbU-dHJ4jf09oLA7FYJ/view?usp=sharing)
+
 ## Requirements
 
 - Windows, with Python 3.11+
@@ -207,15 +211,3 @@ scripted fake LLM (no network calls).
 
 Excel COM automation and the real Google OAuth flow are Windows/credential-dependent
 and are exercised by running the CLI directly rather than in the unit suite.
-
-## Demo video shot list
-
-1. Show `secrets/.env` and `secrets/client_secret.json` present (blur/skip the actual
-   key values).
-2. Run the main example prompt; narrate the printed plan as it appears.
-3. Show the real Excel window opening and the workbook being saved.
-4. Show the Google Sheet URL and open it to show the data.
-5. Show the final verification table (both OK).
-6. Open `traces/<run_id>/trace.html` and walk through a couple of spans, pointing out
-   the captured reasoning content and tool arguments/results.
-7. Run the "skip Google Sheets" prompt to demonstrate dynamic tool selection.
